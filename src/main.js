@@ -36,7 +36,7 @@ import './style.css';
 // - DOMContentLoaded 이벤트에 초기화 등록
 // - 페이지 로드 시 부서 목록 자동 조회
 // ──────────────────────────────────────────────────────────────
-import './js/dept_runner_v2.js';
+import './js/dept_runner_v2_org.js';
 
 // ──────────────────────────────────────────────────────────────
 // 직원 관리 모듈
@@ -44,4 +44,4 @@ import './js/dept_runner_v2.js';
 // - window.initEmployeeTab 전역 등록
 //   → index.html의 showTab('emp-section') 클릭 시 호출됩니다.
 // ──────────────────────────────────────────────────────────────
-import './js/emp_runner_v2.js';
+import './js/emp_runner_v2_org.js';
